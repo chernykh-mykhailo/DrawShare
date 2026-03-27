@@ -1,0 +1,9 @@
+node_modules
+frontend/node_modules
+backend/node_modules
+frontend/dist
+.git
+npm-debug.log
+.env
+backend/uploads
+backend/database.sqlite

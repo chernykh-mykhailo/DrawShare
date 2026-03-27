@@ -1,0 +1,39 @@
+{
+  "title": "DrawShare",
+  "uploadDesc": "Drag & Drop an image here or click to upload",
+  "uploading": "Uploading...",
+  "tools": {
+    "brush": "Brush",
+    "eraser": "Eraser",
+    "color": "Color",
+    "size": "Size",
+    "clear": "Clear All",
+    "undo": "Undo",
+    "redo": "Redo"
+  },
+  "share": {
+    "btn": "Share",
+    "title": "Share Drawing",
+    "readonly": "Share for viewing copy",
+    "copy": "Share to clone (Fork)",
+    "copyLink": "Copy Link",
+    "copied": "Copied!",
+    "home": "Exit"
+  },
+  "zoom": {
+    "in": "Zoom In",
+    "out": "Zoom Out",
+    "reset": "Reset Zoom",
+    "pan": "Pan"
+  },
+  "errors": {
+    "upload": "Error uploading file",
+    "notfound": "Drawing not found"
+  },
+  "expire": {
+    "label": "Delete from server after:",
+    "d7": "1 Week",
+    "d30": "1 Month",
+    "y1": "1 Year"
+  }
+}

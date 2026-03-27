@@ -1,0 +1,30 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Frontend Build
+frontend/dist/
+frontend/.cache/
+
+# Backend Data
+backend/data/
+backend/uploads/
+backend/database.sqlite
+
+# System
+.DS_Store
+Thumbs.db
+
+# Environment Configs
+.env
+.env.local
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln

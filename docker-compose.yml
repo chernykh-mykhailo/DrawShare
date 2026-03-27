@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  drawshare:
+    build: .
+    container_name: drawshare-app
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - drawshare_uploads:/app/backend/uploads
+      - drawshare_data:/app/backend/data
+
+volumes:
+  drawshare_uploads:
+  drawshare_data:
